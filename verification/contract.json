@@ -1,0 +1,8 @@
+{
+  "scope": "终端居中模态框几何计算器，按终端行列与对话框最小内边距居中放置并拒绝小屏溢出。",
+  "domain": "终端宽高、对话框宽高组合共 48 组居中布局验证。",
+  "mutant": [
+    "    if dlg_w > term_w || dlg_h > term_h {",
+    "    if dlg_w > term_w + 20 || dlg_h > term_h + 20 {"
+  ]
+}

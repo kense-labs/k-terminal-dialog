@@ -1,6 +1,6 @@
 # k-terminal-dialog
 
-K1254 · 终端对话框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1254 · 终端对话框 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端居中模态框几何计算器，按终端行列与对话框最小内边距居中放置并拒绝小屏溢出。
 
@@ -11,7 +11,7 @@ K1254 · 终端对话框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_dialog;`：
 
 ```sh
-k add kense-labs/k-terminal-dialog --version "^0.1.0"
+k add kense-labs/k-terminal-dialog --version "^0.1.1"
 k lock
 k audit
 ```

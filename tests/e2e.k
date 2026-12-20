@@ -11,5 +11,9 @@ fn main() {
 
     let small = terminal_dialog::show_dialog(20, 10, 2, 3);
     assert(!small.ok && small.rc == 1);
+    assert(terminal_dialog::dialog_diagnostic(0) == "ok");
+    assert(terminal_dialog::dialog_diagnostic(1) == "invalid_dialog_size");
+    assert(terminal_dialog::dialog_diagnostic(2) == "dialog_exceeds_terminal");
+    assert(terminal_dialog::dialog_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }

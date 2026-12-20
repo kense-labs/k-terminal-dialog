@@ -1,7 +1,7 @@
 namespace terminal_dialog;
 
 import std;
-import .internal.core;
+import .internal.terminal_dialog_core;
 
 struct DialogBox {
     ok:      bool = false,
@@ -26,7 +26,7 @@ fn show_dialog(term_w: i64, term_h: i64, dlg_w: i64, dlg_h: i64) -> DialogBox {
     if dlg_w > term_w || dlg_h > term_h {
         return DialogBox { ok: false, rc: 2, .. };
     }
-    let x = core::center_pos(term_w, dlg_w);
-    let y = core::center_pos(term_h, dlg_h);
+    let x = terminal_dialog_core::center_pos(term_w, dlg_w);
+    let y = terminal_dialog_core::center_pos(term_h, dlg_h);
     return DialogBox { ok: true, rc: 0, x: x, y: y, inner_w: dlg_w - 2, inner_h: dlg_h - 2 };
 }

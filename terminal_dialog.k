@@ -12,14 +12,14 @@ struct DialogBox {
     inner_h: i64  = 0,
 }
 
-fn dialog_diagnostic(rc: i64) -> const u8[:] {
+inline fn dialog_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_dialog_size"; }
     if rc == 2 { return "dialog_exceeds_terminal"; }
     return "unknown_error";
 }
 
-fn show_dialog(term_w: i64, term_h: i64, dlg_w: i64, dlg_h: i64) -> DialogBox {
+inline fn show_dialog(term_w: i64, term_h: i64, dlg_w: i64, dlg_h: i64) -> DialogBox {
     if term_w <= 0 || term_h <= 0 || dlg_w < 4 || dlg_h < 3 {
         return DialogBox { ok: false, rc: 1, .. };
     }
